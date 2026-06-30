@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# FastAPI / local backend
+*.log
+.env
+.env.local
+.env.*.local
+
+# ChromaDB / generated vector storage
+backend/storage/
+storage/chroma/
+backend/storage/chroma/
+
+# Uploaded or raw data files
+backend/uploads/
+uploads/
+papers/
+pdfs/
+*.pdf
+
+# Optional generated data
+backend/data/batch_ingest_summary.json
+
+# Node / React
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+.vite/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Build/cache
+.cache/
+coverage/
