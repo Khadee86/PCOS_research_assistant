@@ -822,80 +822,45 @@ The answer should summarise only the selected paper and should not pull evidence
 
 ---
 
-## Screenshots to Add
+## Screenshots
 
-Add screenshots to a folder such as:
+### Dashboard / Stats View
 
-```text
-docs/screenshots/
-```
-
-Recommended screenshots:
-
-### 1. Dashboard / Stats View
-
-File name:
-
-```text
-docs/screenshots/01-dashboard-stats.png
-```
-
-Screenshot should show:
-
-* PCOS Research Assistant heading
-* Stored papers count
-* Embedded chunks count
-* BiomedBERT label
-* ChromaDB label
-
-Add here:
-
-```md
-![Dashboard stats]("data\screenshots\dashboard_view.png")
-```
+![Dashboard stats](data/screenshots/dashboard_view.png)
 
 ---
 
-### 2. Ask Database Tab
+### Ask Database Tab
 
-File name:
+![Ask Database question view](data/screenshots/ask_database_1.png)
 
-```text
-data\screenshots\ask_database_1.png
-data\screenshots\ask_database_2.png
-```
-### 3. Upload Paper Before Processing
+![Ask Database answer and sources](data/screenshots/ask_database_2.png)
 
-File name:
+---
 
-```text
-data\screenshots\upload.png
-```
-Its not 36
-data\screenshots\upload_2.png
+### Upload Paper Before Processing
 
-### 5. Stored Papers Table
+![Upload paper before processing](data/screenshots/upload.png)
 
-File name:
+---
 
-```text
-data\screenshots\paper_list_1.png
-data\screenshots\paper_list_2.png
-```
+### Upload Paper After Processing
 
-* Stored Papers tab selected
-* Table of papers
-* Columns for paper name, author, and year
+![Upload paper after processing](data/screenshots/upload_2.png)
 
-### 6. Paper-Specific Q&A
+---
 
-File name:
+### Stored Papers Table
 
-```text
-data\screenshots\paper_query_1.png
-data\screenshots\paper_query_2.png
-```
+![Stored papers table view 1](data/screenshots/paper_list_1.png)
 
+![Stored papers table view 2](data/screenshots/paper_list_2.png)
 
+---
 
+### Paper-Specific Q&A
+
+![Paper-specific question view](data/screenshots/paper_query_1.png)
+
+![Paper-specific answer and sources](data/screenshots/paper_query_2.png)
 
